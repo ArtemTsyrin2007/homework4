@@ -1,0 +1,80 @@
+body {
+  background-color: rgb(171, 252, 255);
+}
+
+.content {
+  margin: auto 10%;
+  padding: 20px;
+  text-align: center;
+  background-color: white;
+}
+
+h1 {
+  background-color: teal;
+  color: white;
+  padding: 15px;
+}
+
+div > p {
+  background-color: darkorchid;
+  color: white;
+  padding: 15px;
+  font-weight: bold;
+}
+
+#text1 > p {
+  background-color: antiquewhite;
+  color: black;
+  padding: 15px;
+  font-size: large;
+}
+
+[type="text"] {
+  background-color: lightpink;
+  color: black;
+  padding: 15px;
+  border: none;
+  width: 80%;
+  margin: 10px 0;
+}
+
+.class-example {
+  background-color: gold;
+  color: black;
+  padding: 15px;
+}
+
+.parent-nested div span {
+  background-color: limegreen;
+  color: white;
+  padding: 15px;
+  display: inline-block;
+}
+
+.first-element + .second-element {
+  background-color: coral;
+  color: white;
+  padding: 15px;
+}
+
+div.combined p {
+  background-color: dodgerblue;
+  color: white;
+  padding: 15px;
+}
+
+.link-attr[target] {
+  background-color: chocolate;
+  color: white;
+  padding: 15px;
+  display: inline-block;
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+#main.wrapper > section > p.final-text {
+  background-color: crimson;
+  color: white;
+  padding: 15px;
+  font-weight: bold;
+}

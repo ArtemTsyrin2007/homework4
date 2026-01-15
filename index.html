@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>HOMEWORK4</title>
+  </head>
+  <body>
+    <div class="content">
+      <h1>Селектор за тегом, вага 1</h1>
+
+      <div>
+        <p>
+          Застосовується до тегів p, вкладених у div, на першому рівні, вага 2
+        </p>
+      </div>
+
+      <div id="text1">
+        <p>Застосовується до тегів p з id text1, вага 101</p>
+      </div>
+
+      <input
+        type="text"
+        value="Застосовується до тегів з атрибутом type=text, вага 10"
+      />
+
+      <div class="main-content">
+        <p class="class-example">Застосовується до тегів з класом, вага 10</p>
+      </div>
+
+      <div class="parent-nested">
+        <div>
+          <span>Вкладений селектор, вага 2</span>
+        </div>
+      </div>
+
+      <div class="first-element"></div>
+      <div class="second-element">
+        Послідовність селекторів .first + .second, вага 11
+      </div>
+
+      <div class="combined">
+        <p>Комбінація тег+клас div.combined p, вага 11</p>
+      </div>
+
+      <a href="#" class="link-attr" target="_blank"
+        >Комбінація з атрибутом .link-attr[target], вага 20</a
+      >
+
+      <div id="main" class="wrapper">
+        <section>
+          <p class="final-text">Складна комбінація селекторів, вага 121</p>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
