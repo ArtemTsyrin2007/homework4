@@ -4,9 +4,9 @@ body {
 
 .content {
   margin: auto 10%;
-  padding: 20px;
+  padding: 25px;
   text-align: center;
-  background-color: white;
+  background-color: rgb(111, 118, 255);
 }
 
 h1 {
